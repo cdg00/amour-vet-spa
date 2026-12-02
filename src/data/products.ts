@@ -6,6 +6,14 @@
  * Los `id` son los identificadores reales en la base: no los cambies.
  */
 
+import colalessRosasNavidenasXL from "@/assets/colaless-rosas-navidenas-xl.png.asset.json";
+import colalessDolly from "@/assets/colaless-dolly.png.asset.json";
+import culottesLuna from "@/assets/culottes-luna.png.asset.json";
+import colalessNavidenasRosas2XLA from "@/assets/colaless-navidenas-rosas-2xl-a.png.asset.json";
+import colalessRegularesTiraAncha from "@/assets/colaless-regulares-tira-ancha.png.asset.json";
+import soquetesAltoMax from "@/assets/soquetes-alto-max.png.asset.json";
+import mediasFloyd from "@/assets/medias-floyd.png.asset.json";
+
 export type ProductVariantData = {
   id: string;
   color: string;
@@ -793,6 +801,107 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a91", color: "Verde musgo · 100", colorHex: "#5B6B3A", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b10",
+    name: "Bombacha colaless rosas navideñas",
+    category: "bombachas",
+    price: 3200,
+    image: colalessRosasNavidenasXL.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b11", color: "Rosa · XL", colorHex: "#D98F98", stock: 12, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b20",
+    name: "Colaless Dolly",
+    category: "bombachas",
+    price: 3000,
+    image: colalessDolly.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b21", color: "Blanco", colorHex: "#FFFFFF", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b22", color: "Negro", colorHex: "#111111", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b23", color: "Rosa", colorHex: "#F4B6C2", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b24", color: "Beige", colorHex: "#E3D5C3", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b25", color: "Celeste", colorHex: "#87CEEB", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b26", color: "Rosa fuerte", colorHex: "#EC4899", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b30",
+    name: "Culottes Luna",
+    category: "bombachas",
+    price: 3300,
+    image: culottesLuna.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b31", color: "Beige", colorHex: "#E3D5C3", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b32", color: "Blanco", colorHex: "#FFFFFF", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b33", color: "Negro", colorHex: "#111111", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b34", color: "Rojo", colorHex: "#C1121F", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b35", color: "Gris", colorHex: "#9CA3AF", stock: 2, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b40",
+    name: "Colaless navideñas rosas",
+    category: "bombachas",
+    price: 3200,
+    image: colalessNavidenasRosas2XLA.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b41", color: "Rosa · 2XL", colorHex: "#E8B4B8", stock: 6, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b50",
+    name: "Colaless regulares tira ancha",
+    category: "bombachas",
+    price: 2600,
+    image: colalessRegularesTiraAncha.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b51", color: "Beige", colorHex: "#E3D5C3", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b52", color: "Negro", colorHex: "#111111", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b53", color: "Rosa", colorHex: "#F4B6C2", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b54", color: "Celeste", colorHex: "#87CEEB", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b55", color: "Blanco con negro", colorHex: "#F3F4F6", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b60",
+    name: "Soquetes Alto Max",
+    category: "medias",
+    price: 1500,
+    image: soquetesAltoMax.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b61", color: "Surtidos", colorHex: null, stock: 6, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b70",
+    name: "Medias Floyd",
+    category: "medias",
+    price: 4500,
+    image: mediasFloyd.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b71", color: "Gris con rayas negras", colorHex: "#9CA3AF", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b72", color: "Blanco con rayas verdes", colorHex: "#FFFFFF", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b73", color: "Blanco con rayas azules", colorHex: "#FFFFFF", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b74", color: "Verde con rayas negras", colorHex: "#5B6B3A", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b75", color: "Negro con rayas blancas", colorHex: "#111111", stock: 1, active: true },
     ],
   },
 ];

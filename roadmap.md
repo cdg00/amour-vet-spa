@@ -10,3 +10,7 @@
 - [x] Al salir de una prenda, volver a la misma sección (Medias, Bombachas, etc.) en vez del inicio.
 
 - [x] Cartel de agradecimiento al finalizar pedido (rosa, corazón, datos de transferencia, nota de entregas, botón WhatsApp)
+- [x] Agregar cinco productos nuevos a Bombachas con sus fotos, precios, talles, colores y stock.
+- [x] Unir las fotos cuarta y quinta en la galería deslizable de Colaless navideñas rosas 2XL.
+- [x] Agregar Soquetes Alto Max y Medias Floyd a Medias con sus fotos, colores y stock.
+- [x] Comprobar las fichas y las secciones Bombachas y Medias en la tienda.

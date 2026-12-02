@@ -1,3 +1,6 @@
+import colalessNavidenasRosas2XLA from "@/assets/colaless-navidenas-rosas-2xl-a.png.asset.json";
+import colalessNavidenasRosas2XLB from "@/assets/colaless-navidenas-rosas-2xl-b.png.asset.json";
+
 // Fotos adicionales por producto (galería). Clave = id del producto.
 export const PRODUCT_GALLERY: Record<string, string[]> = {
   // Cola less de algodón (talle 3XL) — 2 fotos
@@ -30,6 +33,11 @@ export const PRODUCT_GALLERY: Record<string, string[]> = {
   "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e30": [
     "/products/slip-rojo-2xl.jpeg",
     "/products/slip-negro-2xl.jpeg",
+  ],
+  // Colaless navideñas rosas 2XL — 2 fotos
+  "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b40": [
+    colalessNavidenasRosas2XLA.url,
+    colalessNavidenasRosas2XLB.url,
   ],
 };
 
