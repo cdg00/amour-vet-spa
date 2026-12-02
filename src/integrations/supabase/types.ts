@@ -23,6 +23,7 @@ export type Database = {
           session_id: string
           variant_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -62,17 +63,18 @@ export type Database = {
           customer_name: string | null
           customer_phone: string
           id: string
-          items: Json
+          items: NonNullable<Json>
           session_id: string | null
           status: string
           total: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_name?: string | null
           customer_phone: string
           id?: string
-          items: Json
+          items: NonNullable<Json>
           session_id?: string | null
           status?: string
           total: number
@@ -82,7 +84,7 @@ export type Database = {
           customer_name?: string | null
           customer_phone?: string
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           session_id?: string | null
           status?: string
           total?: number
@@ -99,6 +101,7 @@ export type Database = {
           product_id: string
           stock: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           color: string
@@ -140,6 +143,7 @@ export type Database = {
           price: number
           stock: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           category: Database["public"]["Enums"]["product_category"]
@@ -172,6 +176,7 @@ export type Database = {
           id: string
           phone: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
