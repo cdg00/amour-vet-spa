@@ -14,3 +14,6 @@
 - [x] Unir las fotos cuarta y quinta en la galería deslizable de Colaless navideñas rosas 2XL.
 - [x] Agregar Soquetes Alto Max y Medias Floyd a Medias con sus fotos, colores y stock.
 - [x] Comprobar las fichas y las secciones Bombachas y Medias en la tienda.
+- [ ] Agregar Colaless regulables tira ancha de morley ($2.800, 6 unidades) con sus colores.
+- [ ] Agregar Colaless regulables tira ancha animal print ($2.800, 6 unidades) con sus colores.
+- [ ] Comprobar fotos, precios, colores y stock de ambos productos en Bombachas.

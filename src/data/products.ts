@@ -13,6 +13,8 @@ import colalessNavidenasRosas2XLA from "@/assets/colaless-navidenas-rosas-2xl-a.
 import colalessRegularesTiraAncha from "@/assets/colaless-regulares-tira-ancha.png.asset.json";
 import soquetesAltoMax from "@/assets/soquetes-alto-max.png.asset.json";
 import mediasFloyd from "@/assets/medias-floyd.png.asset.json";
+import colalessRegulablesMorley from "@/assets/colaless-regulables-morley.png.asset.json";
+import colalessRegulablesAnimalPrint from "@/assets/colaless-regulables-animal-print.png.asset.json";
 
 export type ProductVariantData = {
   id: string;
@@ -902,6 +904,35 @@ export const PRODUCTS: ProductData[] = [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b73", color: "Blanco con rayas azules", colorHex: "#FFFFFF", stock: 1, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b74", color: "Verde con rayas negras", colorHex: "#5B6B3A", stock: 1, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b75", color: "Negro con rayas blancas", colorHex: "#111111", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b80",
+    name: "Colaless regulables tira ancha de morley",
+    category: "bombachas",
+    price: 2800,
+    image: colalessRegulablesMorley.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b81", color: "Negro", colorHex: "#111111", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b82", color: "Blanco", colorHex: "#FFFFFF", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b83", color: "Beige", colorHex: "#E3D5C3", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b84", color: "Rojo", colorHex: "#C1121F", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b90",
+    name: "Colaless regulables tira ancha animal print",
+    category: "bombachas",
+    price: 2800,
+    image: colalessRegulablesAnimalPrint.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b91", color: "Animal print con negro", colorHex: "#111111", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b92", color: "Animal print con beige", colorHex: "#E3D5C3", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b93", color: "Animal print con blanco", colorHex: "#FFFFFF", stock: 2, active: true },
     ],
   },
 ];
