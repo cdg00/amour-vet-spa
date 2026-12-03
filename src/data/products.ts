@@ -74,18 +74,6 @@ export const PRODUCTS: ProductData[] = [
     ],
   },
   {
-    id: "6f9e0137-42db-40e9-9616-8050b43c0419",
-    name: "Conjunto armado gris (talle 90)",
-    category: "lenceria",
-    price: 14500,
-    image: "/products/lenceria-gris-90.jpeg",
-    featured: true,
-    active: true,
-    variants: [
-      { id: "9fb1b32a-cbdd-4395-bd0f-15cda38beaee", color: "Único", colorHex: null, stock: 10, active: true },
-    ],
-  },
-  {
     id: "3ba6bd16-e9ea-4962-ba22-5c5eba133332",
     name: "Conjunto armado negro (talle 100)",
     category: "lenceria",
@@ -95,18 +83,6 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "349a6527-15f1-481f-8cba-db041ccd8973", color: "Único", colorHex: null, stock: 10, active: true },
-    ],
-  },
-  {
-    id: "93662d11-6c6d-4315-9c4b-bc295c07bd37",
-    name: "Conjunto armado negro (talle 95)",
-    category: "lenceria",
-    price: 10500,
-    image: "/products/lenceria-negro-95.jpeg",
-    featured: true,
-    active: true,
-    variants: [
-      { id: "0f0cbca9-1875-4d24-98d0-be0347eec6ff", color: "Único", colorHex: null, stock: 10, active: true },
     ],
   },
   {
@@ -488,54 +464,6 @@ export const PRODUCTS: ProductData[] = [
     ],
   },
   {
-    id: "63b5b08a-ac9e-4a75-a84b-73f6af2a5670",
-    name: "Polvo de hadas",
-    category: "maquillaje",
-    price: 3500,
-    image: "/products/maq-polvo-hadas.jpeg",
-    featured: true,
-    active: true,
-    variants: [
-      { id: "42437bb2-8986-41d3-a66a-26a75cf1a8f4", color: "Único", colorHex: null, stock: 10, active: true },
-    ],
-  },
-  {
-    id: "f2dbd7e8-0661-490b-8437-e68743ef9d53",
-    name: "Toallitas desmaquillantes",
-    category: "maquillaje",
-    price: 5000,
-    image: "/products/maq-toallitas.jpeg",
-    featured: true,
-    active: true,
-    variants: [
-      { id: "ea630ffd-12f7-4fe3-b1a0-26fa41cf8cfd", color: "Único", colorHex: null, stock: 10, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7ea0",
-    name: "Brochas",
-    category: "maquillaje",
-    price: 3000,
-    image: "/products/brochas-maquillaje.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7ea1", color: "Único", colorHex: null, stock: 1, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7eb0",
-    name: "Lip oil",
-    category: "maquillaje",
-    price: 3000,
-    image: "/products/lip-oil-gloss.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7eb1", color: "Único", colorHex: null, stock: 1, active: true },
-    ],
-  },
-  {
 
     id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e40",
     name: "Neceser tejido blanco",
@@ -546,18 +474,6 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e41", color: "Único", colorHex: null, stock: 1, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e50",
-    name: "Neceser animal print",
-    category: "accesorios",
-    price: 12000,
-    image: "/products/cartuchera-animal-print.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e51", color: "Único", colorHex: null, stock: 1, active: true },
     ],
   },
   {
@@ -698,30 +614,6 @@ export const PRODUCTS: ProductData[] = [
     ],
   },
   {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a10",
-    name: "Maya negra",
-    category: "mallas",
-    price: 19000,
-    image: "/products/malla-1.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a11", color: "Negro · 2", colorHex: "#111111", stock: 1, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a20",
-    name: "Maya negra",
-    category: "mallas",
-    price: 21000,
-    image: "/products/malla-2.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a21", color: "Negro · 5", colorHex: "#111111", stock: 1, active: true },
-    ],
-  },
-  {
     id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a30",
     name: "Maya marrón",
     category: "mallas",
@@ -731,18 +623,6 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a31", color: "Marrón · 4", colorHex: "#7B4A2D", stock: 1, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a40",
-    name: "Maya chocolate con blanco",
-    category: "mallas",
-    price: 19000,
-    image: "/products/malla-4.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a41", color: "Chocolate con blanco · 2", colorHex: "#4E2E1E", stock: 1, active: true },
     ],
   },
   {
@@ -779,18 +659,6 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a71", color: "Blanco · 100", colorHex: "#FFFFFF", stock: 1, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a80",
-    name: "Maya turquesa",
-    category: "mallas",
-    price: 19000,
-    image: "/products/malla-8.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a81", color: "Turquesa · 90", colorHex: "#14B8A6", stock: 1, active: true },
     ],
   },
   {
