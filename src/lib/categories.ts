@@ -24,7 +24,6 @@ export const CATEGORIES: {
   { slug: "lenceria", label: "Lencería", subtitle: "Conjuntos", image: lenceria },
   { slug: "bombachas", label: "Bombachas", subtitle: "Cola less · Vedetinas", image: bombachas },
   { slug: "medias", label: "Medias", subtitle: "Soquetes · 3/4", image: medias },
-  { slug: "accesorios", label: "Accesorios", subtitle: "Detalles", image: accesorios },
   { slug: "boxers", label: "Boxer", subtitle: "Hombre", image: boxers },
   { slug: "mallas", label: "Mayas", subtitle: "Verano", image: mallas },
 ];

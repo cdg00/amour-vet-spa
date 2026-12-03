@@ -471,7 +471,7 @@ export const PRODUCTS: ProductData[] = [
     price: 12000,
     image: "/products/cartuchera-tejida-blanca.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e41", color: "Único", colorHex: null, stock: 1, active: true },
     ],
@@ -527,7 +527,7 @@ export const PRODUCTS: ProductData[] = [
     price: 5000,
     image: "/products/cuellito-lycra.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e61", color: "Único", colorHex: null, stock: 3, active: true },
     ],
@@ -539,7 +539,7 @@ export const PRODUCTS: ProductData[] = [
     price: 4000,
     image: "/products/cancan-semiopaca.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e71", color: "Único", colorHex: null, stock: 1, active: true },
     ],
@@ -671,6 +671,42 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a91", color: "Verde musgo · 100", colorHex: "#5B6B3A", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c10",
+    name: "Maya negra talle 95",
+    category: "mallas",
+    price: 19000,
+    image: "/__l5e/assets-v1/32b4f04f-a4ab-4a7f-bca5-3bbc102257c6/maya-nueva-39.png",
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c11", color: "Negro · 95", colorHex: "#111111", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c20",
+    name: "Maya chocolate talle 85",
+    category: "mallas",
+    price: 16000,
+    image: "/__l5e/assets-v1/ce836127-997d-4902-808a-67290f5d308b/maya-nueva-40.png",
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c21", color: "Chocolate · 85", colorHex: "#4E2E1E", stock: 1, active: true },
+    ],
+  },
+  {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c30",
+    name: "Maya negra talle 90",
+    category: "mallas",
+    price: 19000,
+    image: "/__l5e/assets-v1/2d4fd9a2-81b0-4bc4-84e8-df0ccc84354c/maya-nueva-41.png",
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c31", color: "Negro · 90", colorHex: "#111111", stock: 1, active: true },
     ],
   },
   {
