@@ -29,9 +29,8 @@ export const PRODUCT_GALLERY: Record<string, string[]> = {
     "/products/boxer-uomo-azul.jpeg",
     "/products/boxer-uomo-rojo.jpeg",
   ],
-  // Slip — 2 fotos
+  // Slip — 1 foto
   "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e30": [
-    "/products/slip-rojo-2xl.jpeg",
     "/products/slip-negro-2xl.jpeg",
   ],
   // Colaless navideñas rosas 2XL — 2 fotos

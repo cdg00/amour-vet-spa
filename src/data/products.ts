@@ -360,7 +360,7 @@ export const PRODUCTS: ProductData[] = [
     price: 4800,
     image: "/products/vedetinas-2xl.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
       { id: "75a9ed5a-4e6a-4e55-9a00-ac87509b29d3", color: "Blanco", colorHex: null, stock: 2, active: true },
       { id: "759523af-cc89-47a0-84f2-e4e4710a7ca6", color: "Rojo", colorHex: null, stock: 2, active: true },
@@ -373,7 +373,7 @@ export const PRODUCTS: ProductData[] = [
     price: 4800,
     image: "/products/vedetinas-xl.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
       { id: "d90d73b3-5aa9-40c0-b83d-63e1d46c94b8", color: "Blanco", colorHex: null, stock: 2, active: true },
       { id: "b748d22c-5b0e-4dbc-80e1-25b3525f5df4", color: "Natural", colorHex: null, stock: 2, active: true },
@@ -512,11 +512,11 @@ export const PRODUCTS: ProductData[] = [
     name: "Slip",
     category: "boxers",
     price: 4000,
-    image: "/products/slip-rojo-2xl.jpeg",
+    image: "/products/slip-negro-2xl.jpeg",
     featured: false,
     active: true,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e31", color: "Rojo · 2XL", colorHex: "#DC2626", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e31", color: "Rojo · 2XL", colorHex: "#DC2626", stock: 0, active: false },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e32", color: "Negro · 2XL", colorHex: "#111111", stock: 1, active: true },
     ],
   },
@@ -582,7 +582,7 @@ export const PRODUCTS: ProductData[] = [
     price: 4900,
     image: "/products/colaless-algodon-2xl.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7ec1", color: "Chocolate · 2XL", colorHex: "#5C3A21", stock: 1, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7ec2", color: "Chocolate claro · 2XL", colorHex: "#A9744F", stock: 1, active: true },
