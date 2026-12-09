@@ -718,7 +718,7 @@ export const PRODUCTS: ProductData[] = [
     featured: false,
     active: true,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b11", color: "Rosa · XL", colorHex: "#D98F98", stock: 12, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b11", color: "Rosa · XL", colorHex: "#D98F98", stock: 6, active: true },
     ],
   },
   {
@@ -763,7 +763,7 @@ export const PRODUCTS: ProductData[] = [
     featured: false,
     active: true,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b41", color: "Rosa · 2XL", colorHex: "#E8B4B8", stock: 6, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b41", color: "Rosa · 2XL", colorHex: "#E8B4B8", stock: 5, active: true },
     ],
   },
   {
