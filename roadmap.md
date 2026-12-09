@@ -18,5 +18,6 @@
 - [x] Agregar Colaless regulables tira ancha animal print ($2.800, 6 unidades) con sus colores.
 - [x] Comprobar fotos, precios, colores y stock de ambos productos en Bombachas.
 - [x] Poner 6 disponibles en Cola less rosas navideñas XL y 5 en Cola less navideñas rosas 2XL.
-- [ ] Borrar las mayas chocolate y verde musgo indicadas (esperando cuál de cada par).
+- [x] Borrar las dos Maya verde musgo (talle 4 y talle 100).
+- [ ] Borrar la Maya chocolate indicada (esperando talle: 85 o 4).
 

@@ -626,18 +626,6 @@ export const PRODUCTS: ProductData[] = [
     ],
   },
   {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a50",
-    name: "Maya verde musgo",
-    category: "mallas",
-    price: 19000,
-    image: "/products/malla-5.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a51", color: "Verde musgo · 4", colorHex: "#5B6B3A", stock: 1, active: true },
-    ],
-  },
-  {
     id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a60",
     name: "Maya chocolate",
     category: "mallas",
@@ -659,18 +647,6 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a71", color: "Blanco · 100", colorHex: "#FFFFFF", stock: 1, active: true },
-    ],
-  },
-  {
-    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a90",
-    name: "Maya verde musgo",
-    category: "mallas",
-    price: 19000,
-    image: "/products/malla-9.jpeg",
-    featured: false,
-    active: true,
-    variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8a91", color: "Verde musgo · 100", colorHex: "#5B6B3A", stock: 1, active: true },
     ],
   },
   {
