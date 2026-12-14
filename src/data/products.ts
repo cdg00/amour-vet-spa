@@ -15,6 +15,7 @@ import soquetesAltoMax from "@/assets/soquetes-alto-max.png.asset.json";
 import mediasFloyd from "@/assets/medias-floyd.png.asset.json";
 import colalessRegulablesMorley from "@/assets/colaless-regulables-morley.png.asset.json";
 import colalessRegulablesAnimalPrint from "@/assets/colaless-regulables-animal-print.png.asset.json";
+import mayaVerde100 from "@/assets/maya-verde-100.png.asset.json";
 
 export type ProductVariantData = {
   id: string;
@@ -486,9 +487,7 @@ export const PRODUCTS: ProductData[] = [
     active: true,
     variants: [
       { id: "08f5e52b-7f66-4338-bc38-1a60d7bc94bb", color: "Azul · 3XL", colorHex: "#1E3A8A", stock: 1, active: true },
-      { id: "fffc3cf3-b2b3-4f94-99c7-30dbb4b7ac3d", color: "Azul · L", colorHex: "#1E3A8A", stock: 1, active: true },
       { id: "438682d7-6ca5-487e-aa01-1631851ed579", color: "Blanco · 3XL", colorHex: "#FFFFFF", stock: 1, active: true },
-      { id: "df60a895-7ab4-4b8c-9981-95041a4e098c", color: "Gris oscuro · L", colorHex: "#374151", stock: 1, active: true },
       { id: "0baa4dc9-0952-473d-ac21-918f2bb21477", color: "Negro · 3XL", colorHex: "#111111", stock: 1, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e16", color: "Rojo · XL", colorHex: "#DC2626", stock: 1, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a7e17", color: "Gris · 2XL", colorHex: "#9CA3AF", stock: 1, active: true },
@@ -674,6 +673,18 @@ export const PRODUCTS: ProductData[] = [
     ],
   },
   {
+    id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c40",
+    name: "Maya verde talle 100",
+    category: "mallas",
+    price: 19000,
+    image: mayaVerde100.url,
+    featured: false,
+    active: true,
+    variants: [
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c41", color: "Verde · 100", colorHex: "#4B5320", stock: 1, active: true },
+    ],
+  },
+  {
     id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b10",
     name: "Bombacha colaless rosas navideñas",
     category: "bombachas",
@@ -682,7 +693,7 @@ export const PRODUCTS: ProductData[] = [
     featured: false,
     active: true,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b11", color: "Rosa · XL", colorHex: "#D98F98", stock: 6, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b11", color: "Rosa · XL", colorHex: "#D98F98", stock: 4, active: true },
     ],
   },
   {
@@ -798,9 +809,9 @@ export const PRODUCTS: ProductData[] = [
     featured: false,
     active: true,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b91", color: "Animal print con negro", colorHex: "#111111", stock: 2, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b92", color: "Animal print con beige", colorHex: "#E3D5C3", stock: 2, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b93", color: "Animal print con blanco", colorHex: "#FFFFFF", stock: 2, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b91", color: "Animal print con negro", colorHex: "#111111", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b92", color: "Animal print con beige", colorHex: "#E3D5C3", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b93", color: "Animal print con blanco", colorHex: "#FFFFFF", stock: 1, active: true },
     ],
   },
 ];

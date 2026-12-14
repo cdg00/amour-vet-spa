@@ -21,7 +21,7 @@ export const CATEGORIES: {
   subtitle: string;
   image: string;
 }[] = [
-  { slug: "lenceria", label: "Lencería", subtitle: "Conjuntos", image: lenceria },
+  { slug: "lenceria", label: "Conjuntos", subtitle: "Lencería", image: lenceria },
   { slug: "bombachas", label: "Bombachas", subtitle: "Cola less · Vedetinas", image: bombachas },
   { slug: "medias", label: "Medias", subtitle: "Soquetes · 3/4", image: medias },
   { slug: "boxers", label: "Boxer", subtitle: "Hombre", image: boxers },

@@ -20,4 +20,9 @@
 - [x] Poner 6 disponibles en Cola less rosas navideñas XL y 5 en Cola less navideñas rosas 2XL.
 - [x] Borrar las dos Maya verde musgo (talle 4 y talle 100).
 - [x] Borrar la Maya chocolate talle 4 ($19.000); queda la talle 85 ($16.000).
+- [x] Quitar los bóxer capicúa talle L y sus fotos de la galería.
+- [x] Cambiar el nombre visible de Lencería a Conjuntos.
+- [x] Dejar una unidad de cada color de las colaless regulables animal print.
+- [x] Dejar 4 unidades de las colaless rosas navideñas XL.
+- [x] Agregar Maya verde talle 100 ($19.000, 1 unidad) con su foto y comprobar la tienda.
 
