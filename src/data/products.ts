@@ -387,9 +387,9 @@ export const PRODUCTS: ProductData[] = [
     price: 3000,
     image: "/products/media-34-blanca-altomax.jpeg",
     featured: false,
-    active: true,
+    active: false,
     variants: [
-      { id: "22222222-0000-4000-8000-00000000000a", color: "Único", colorHex: null, stock: 10, active: true },
+      { id: "22222222-0000-4000-8000-00000000000a", color: "Único", colorHex: null, stock: 0, active: false },
     ],
   },
   {
@@ -667,9 +667,9 @@ export const PRODUCTS: ProductData[] = [
     price: 19000,
     image: "/__l5e/assets-v1/2d4fd9a2-81b0-4bc4-84e8-df0ccc84354c/maya-nueva-41.png",
     featured: false,
-    active: true,
+    active: false,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c31", color: "Negro · 90", colorHex: "#111111", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8c31", color: "Negro · 90", colorHex: "#111111", stock: 0, active: false },
     ],
   },
   {
@@ -738,7 +738,7 @@ export const PRODUCTS: ProductData[] = [
     featured: false,
     active: true,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b41", color: "Rosa · 2XL", colorHex: "#E8B4B8", stock: 5, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b41", color: "Rosa · 2XL", colorHex: "#E8B4B8", stock: 1, active: true },
     ],
   },
   {
@@ -764,9 +764,9 @@ export const PRODUCTS: ProductData[] = [
     price: 1500,
     image: soquetesAltoMax.url,
     featured: false,
-    active: true,
+    active: false,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b61", color: "Surtidos", colorHex: null, stock: 6, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b61", color: "Surtidos", colorHex: null, stock: 0, active: false },
     ],
   },
   {
@@ -782,7 +782,6 @@ export const PRODUCTS: ProductData[] = [
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b72", color: "Blanco con rayas verdes", colorHex: "#FFFFFF", stock: 2, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b73", color: "Blanco con rayas azules", colorHex: "#FFFFFF", stock: 1, active: true },
       { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b74", color: "Verde con rayas negras", colorHex: "#5B6B3A", stock: 1, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b75", color: "Negro con rayas blancas", colorHex: "#111111", stock: 1, active: true },
     ],
   },
   {

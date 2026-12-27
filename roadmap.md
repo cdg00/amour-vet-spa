@@ -25,4 +25,5 @@
 - [x] Dejar una unidad de cada color de las colaless regulables animal print.
 - [x] Dejar 4 unidades de las colaless rosas navideñas XL.
 - [x] Agregar Maya verde talle 100 ($19.000, 1 unidad) con su foto y comprobar la tienda.
+- [x] Quitar Maya negra 90, Soquetes Alto Max y Media 3/4 blanca; quitar Floyd negro con rayas blancas y dejar una colaless navideña rosa 2XL. Comprobar la tienda.
 
