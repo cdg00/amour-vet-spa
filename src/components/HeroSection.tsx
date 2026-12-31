@@ -2,6 +2,15 @@ import { motion } from "framer-motion";
 import { Link } from "@tanstack/react-router";
 import heroImage from "@/assets/hero-lingerie.jpg";
 import Logo from "./Logo";
+import dolly from "@/assets/colaless-dolly.png.asset.json";
+import luna from "@/assets/culottes-luna.png.asset.json";
+
+const entrancePhotos = [
+  "/products/lenceria-beige-100.jpeg",
+  dolly.url,
+  "/products/lenceria-blanco-100.jpeg",
+  luna.url,
+];
 
 export default function HeroSection() {
   return (
@@ -12,9 +21,18 @@ export default function HeroSection() {
           alt="Lencería de encaje sobre seda"
           width={1920}
           height={1080}
+          fetchPriority="high"
           className="h-full w-full object-cover"
         />
         <div className="absolute inset-0 bg-foreground/55" />
+      </div>
+
+      <div aria-hidden="true" data-testid="entrance-photos" className="entrance-photos">
+        {entrancePhotos.map((src, i) => (
+          <div key={src} className={`entrance-photo entrance-photo-${i}`}>
+            <img src={src} alt="" width={240} height={300} className="h-full w-full object-cover" />
+          </div>
+        ))}
       </div>
 
       <div className="relative z-10 mx-auto max-w-3xl px-6 text-center text-background">
