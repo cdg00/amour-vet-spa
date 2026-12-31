@@ -88,6 +88,11 @@
   --rose-bright-foreground: oklch(0.99 0.003 20);
   --soft-grey: oklch(0.55 0.01 280);
   --silk: oklch(0.99 0.003 20);
+  --sticker-pink: oklch(0.79 0.09 10);
+  --sticker-nude: oklch(0.82 0.045 50);
+  --sticker-burgundy: oklch(0.5 0.13 15);
+  --sticker-red: oklch(0.68 0.13 20);
+  --sticker-cream: oklch(0.97 0.018 65);
 
   --font-family-serif: 'Playfair Display', Georgia, serif;
   --font-family-body: 'Inter', system-ui, sans-serif;
@@ -113,8 +118,8 @@
   .text-balance { text-wrap: balance; }
 }
 
-/* A brief entrance, never a loop; decorative photos cannot intercept clicks. */
-.entrance-photos {
+/* Lightweight satin stickers: one brief entrance, with the content above them. */
+.entrance-stickers {
   position: absolute;
   inset: 0;
   pointer-events: none;
@@ -122,39 +127,43 @@
   overflow: hidden;
 }
 
-.entrance-photo {
+.entrance-sticker {
   position: absolute;
-  top: 0;
-  width: clamp(76px, 14vw, 190px);
-  aspect-ratio: 4 / 5;
-  padding: 5px;
-  background: var(--background);
-  border-radius: 12px;
-  box-shadow: 0 18px 45px oklch(from var(--foreground) l c h / 0.3);
+  top: 12%;
+  width: clamp(70px, 12vw, 150px);
+  pointer-events: none;
+  --sticker-color: var(--sticker-pink);
+  --sticker-light: color-mix(in oklch, var(--sticker-color), var(--sticker-cream) 65%);
+  --sticker-shade: color-mix(in oklch, var(--sticker-color), var(--sticker-burgundy) 32%);
   opacity: 0;
-  animation: entrance-photo-fall 4.2s ease-in both;
-  will-change: transform, opacity;
+  animation: entrance-sticker-fall 2.5s cubic-bezier(0.22, 0.61, 0.36, 1) both;
 }
-.entrance-photo img { border-radius: 8px; }
-.entrance-photo-0 { left: 3%; --tilt: -16deg; }
-.entrance-photo-1 { left: 22%; --tilt: 12deg; animation-delay: 0.35s; }
-.entrance-photo-2 { right: 22%; --tilt: -10deg; animation-delay: 0.7s; }
-.entrance-photo-3 { right: 3%; --tilt: 18deg; animation-delay: 1.05s; }
+.entrance-sticker-art {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 8px oklch(from var(--foreground) l c h / 0.2));
+}
+.entrance-sticker-0 { left: 4%; --tilt: -16deg; --drift: -18px; }
+.entrance-sticker-1 { left: 18%; top: 2%; --tilt: 12deg; --drift: -25px; --sticker-color: var(--sticker-nude); animation-delay: 0.15s; }
+.entrance-sticker-2 { right: 4%; --tilt: 14deg; --drift: 18px; --sticker-color: var(--sticker-burgundy); animation-delay: 0.3s; }
+.entrance-sticker-3 { right: 18%; top: 2%; --tilt: -10deg; --drift: 25px; --sticker-color: var(--sticker-red); animation-delay: 0.1s; }
 
-@keyframes entrance-photo-fall {
-  0% { opacity: 0; transform: translate3d(0, -350px, -180px) rotateX(30deg) rotateZ(var(--tilt)); }
-  12% { opacity: 0.85; }
-  55% { opacity: 0.75; }
-  100% { opacity: 0; transform: translate3d(0, 100vh, 100px) rotateX(-18deg) rotateY(25deg) rotateZ(calc(var(--tilt) * -1)); }
+@keyframes entrance-sticker-fall {
+  0% { opacity: 0; transform: translate3d(0, -160px, -100px) rotateX(25deg) rotateZ(var(--tilt)) scale(0.8); }
+  18% { opacity: 0.9; }
+  60% { opacity: 0.8; }
+  100% { opacity: 0; transform: translate3d(var(--drift), 48vh, 50px) rotateX(-12deg) rotateY(18deg) rotateZ(calc(var(--tilt) * -1)) scale(0.7); }
 }
 
 @media (max-width: 640px) {
-  .entrance-photo { width: 76px; }
-  .entrance-photo-1 { left: 5%; animation-delay: 1.3s; }
-  .entrance-photo-2 { right: 5%; }
+  .entrance-sticker { width: 68px; }
+  .entrance-sticker-0 { left: 0; }
+  .entrance-sticker-1 { left: 14%; top: 0; }
+  .entrance-sticker-2 { right: 0; }
+  .entrance-sticker-3 { right: 14%; top: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .entrance-photos { display: none; }
-  .entrance-photo { animation: none; will-change: auto; }
+  .entrance-stickers { display: none; }
+  .entrance-sticker { animation: none; }
 }
