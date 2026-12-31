@@ -27,3 +27,5 @@
 - [x] Agregar Maya verde talle 100 ($19.000, 1 unidad) con su foto y comprobar la tienda.
 - [x] Quitar Maya negra 90, Soquetes Alto Max y Media 3/4 blanca; quitar Floyd negro con rayas blancas y dejar una colaless navideña rosa 2XL. Comprobar la tienda.
 
+
+- [x] Retirar las colaless animal print y tira ancha de morley del catálogo y de las opciones de compra.

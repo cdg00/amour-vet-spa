@@ -39,13 +39,14 @@ describe("stock del catálogo", () => {
     expect(totalStock(product)).toBe(5);
   });
 
-  it("deja una unidad de cada color de las colaless regulables animal print", () => {
-    const product = productById("5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b90");
-    expect(Object.fromEntries(product.variants.map((variant) => [variant.color, variant.stock]))).toEqual({
-      "Animal print con negro": 1,
-      "Animal print con beige": 1,
-      "Animal print con blanco": 1,
-    });
+  it.each([
+    "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b80",
+    "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b90",
+  ])("no ofrece las colaless retiradas %s", (id) => {
+    const product = productById(id);
+    expect(product.active).toBe(false);
+    expect(totalStock(product)).toBe(0);
+    expect(product.variants.every((variant) => !variant.active && variant.stock === 0)).toBe(true);
   });
 
   it("deja cuatro colaless rosas navideñas XL", () => {

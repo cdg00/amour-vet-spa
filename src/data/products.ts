@@ -791,12 +791,12 @@ export const PRODUCTS: ProductData[] = [
     price: 2800,
     image: colalessRegulablesMorley.url,
     featured: false,
-    active: true,
+    active: false,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b81", color: "Negro", colorHex: "#111111", stock: 2, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b82", color: "Blanco", colorHex: "#FFFFFF", stock: 1, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b83", color: "Beige", colorHex: "#E3D5C3", stock: 2, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b84", color: "Rojo", colorHex: "#C1121F", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b81", color: "Negro", colorHex: "#111111", stock: 0, active: false },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b82", color: "Blanco", colorHex: "#FFFFFF", stock: 0, active: false },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b83", color: "Beige", colorHex: "#E3D5C3", stock: 0, active: false },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b84", color: "Rojo", colorHex: "#C1121F", stock: 0, active: false },
     ],
   },
   {
@@ -806,11 +806,11 @@ export const PRODUCTS: ProductData[] = [
     price: 2800,
     image: colalessRegulablesAnimalPrint.url,
     featured: false,
-    active: true,
+    active: false,
     variants: [
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b91", color: "Animal print con negro", colorHex: "#111111", stock: 1, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b92", color: "Animal print con beige", colorHex: "#E3D5C3", stock: 1, active: true },
-      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b93", color: "Animal print con blanco", colorHex: "#FFFFFF", stock: 1, active: true },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b91", color: "Animal print con negro", colorHex: "#111111", stock: 0, active: false },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b92", color: "Animal print con beige", colorHex: "#E3D5C3", stock: 0, active: false },
+      { id: "5b0c1e2a-7d3f-4a91-b6e8-0f2c9d4a8b93", color: "Animal print con blanco", colorHex: "#FFFFFF", stock: 0, active: false },
     ],
   },
 ];
